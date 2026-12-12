@@ -1,9 +1,9 @@
 cask "allstreams" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.18"
-  sha256 arm:   "18be551defed133c96ff50c0ed61d283990d30010ac7080159431ef6c0574e10",
-         intel: "ba6138d980b7ec792cd104b1b835183d153779027f47969bc9714e10f5affd3a"
+  version "1.0.20"
+  sha256 arm:   "f00a9cecd2ad881dbf046f3e4195789168117ab55f02515d4eb6884c1e7b4264",
+         intel: "ca192106406b2386f3845f595ad37483cd95993558f5e032cef7b8603c94d969"
 
   url "https://github.com/tanaydin/AllStreams/releases/download/v#{version}/AllStreams-#{version}-mac-#{arch}.dmg"
   name "AllStreams"
